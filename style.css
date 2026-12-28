@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #102c26;
+    color: white;
+}
+
+.logo {
+    color: #d6b36a;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #d6b36a;
+}
+
+.hero {
+    height: 85vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)),
+        url("https://images.unsplash.com/photo-1566073771259-6a8506099945")
+        center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #c5a15b;
+    color: white;
+    padding: 14px 25px;
+    margin: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background: #a98743;
+}
+
+.about, .rooms, .services, .contact {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+footer {
+    background: #102c26;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+
+
+
+.room-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.room-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.room-card h2 {
+    color: #102c26;
+    margin-bottom: 15px;
+}
+
+.room-card p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.room-card h3 {
+    color: #a98743;
+    margin: 20px 0;
+}
+
+
+
+.booking-section {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+    border-radius: 10px;
+}
+
+.booking-section h1 {
+    text-align: center;
+    color: #102c26;
+    margin-bottom: 15px;
+}
+
+.booking-section p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.booking-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-section label {
+    font-weight: bold;
+}
+
+.booking-section input,
+.booking-section select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100%;
+}
+
+.booking-section button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+    .booking-section {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+}
+
+
+/* ADMIN DASHBOARD STYLING */
+
+.booking-section {
+    width: 95%;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.booking-section h1,
+.booking-section h2,
+.booking-section p {
+    margin-bottom: 20px;
+}
+
+/* Navigation arrangement */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 5%;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header nav a {
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Dashboard table */
+.booking-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    color: #222;
+    font-size: 14px;
+}
+
+.booking-section th,
+.booking-section td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.booking-section th {
+    background: #174d35;
+    color: white;
+}
+
+.booking-section tr:nth-child(even) {
+    background: #f2f6f3;
+}
+
+/* Action buttons */
+.booking-section td form {
+    margin: 5px 0;
+}
+
+.booking-section button {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #174d35;
+    color: white;
+}
+
+.booking-section button:hover {
+    background: #b58b35;
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+    .booking-section {
+        overflow-x: auto;
+    }
+
+    .booking-section table {
+        min-width: 950px;
+    }
+}
+
+/* ABOUT US PAGE */
+
+.about-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.about-section h1 {
+    text-align: center;
+    color: #1b5e20;
+    margin-bottom: 25px;
+}
+
+.about-section h2 {
+    color: #1b5e20;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.about-section ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.about-section li {
+    margin-bottom: 8px;
+}
+
+.about-section .btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 22px;
+    background-color: #1b5e20;
+    color: white;
+    border-radius: 5px;
+}
